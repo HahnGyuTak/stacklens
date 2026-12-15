@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta name="description" content="국내 AI 인턴과 산학장학생 공고에 나온 필수 기술과 우대 경험을 월별, 기업별로 비교합니다.">
+  <title>StackLens · AI 인재 트렌드</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a href="#overview" class="logo" aria-label="StackLens 홈"><img alt="" src="mark.svg">StackLens</a>
+    <nav aria-label="주 메뉴">
+      <a href="#overview">트렌드 개요</a>
+      <a href="#companies">기업 비교</a>
+      <a href="#jobs">채용 공고</a>
+    </nav>
+    <div class="status"><i></i><span id="updated">데이터 확인 중</span></div>
+    <button class="tool" data-action="info" aria-label="데이터 집계 기준" title="데이터 집계 기준"><span data-icon="info"></span></button>
+  </div></header>
+  <main class="wrap">
+    <section id="heading"></section>
+    <div id="filters"></div>
+    <div id="content"><p class="empty" role="status">공고를 불러오는 중입니다.</p></div>
+    <footer><span>StackLens</span><button data-action="info">출처 및 집계 기준</button><button data-action="export">CSV 다운로드</button></footer>
+  </main>
+  <dialog id="panel" aria-labelledby="dialogHeading"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
